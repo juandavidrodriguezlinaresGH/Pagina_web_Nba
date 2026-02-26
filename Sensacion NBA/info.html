@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html> 
+<head>  
+
+<title> Formulario Contacto </title>
+
+<h1 style ="text-align:center;"> Cuentanos Sobre ti  </h1>
+<link rel="stylesheet" href="style_info.css">
+
+</head>
+
+<body>  
+
+ <h2>Ingresa tus datos de contacto </h2>   
+
+ <form action="/procesar datos" method="post">
+<p> 
+<label for="nombre"> Nombre Completo </label><br>
+<input type="text" id="nombre" name="nombre_usuario" placeholder="Escribe tu nombre " required>
+</p>
+<br>
+<p> 
+<label for="email"> Correo Electronico </label><br>
+<input type="email" id="email" name="email_usuario" value="emailuser@gmail.com " required>
+</p>
+<br>
+<label for="edad"> Edad </label><br>
+<input type="number" id="edad" name="edad_usuario" min="8" max="120" required>
+<br>
+
+<p>   
+
+
+<span>Genero</span> <br>
+
+<input type="radio" id="masc" name="Genero" value="H" >
+<label for="masc"> Hombre </label>
+
+<input type="radio" id="fem" name="Genero" value="M" >
+<label for="fem"> Mujer </label>
+
+<input type="radio" id="No binario" name="Genero" value="N" >
+<label for="nobin"> No binario </label>
+
+<input type="radio" id="otro" name="Genero" value="O" >
+<label for="fem"> Otro </label>
+<br>
+</p>
+
+<p>   
+<label for="conocido"> Como nos Conociste </label>
+
+  
+<select id="conocido" name="usuario_conocido"><br>
+<option value="yt">Youtube  </option>
+<option value="ig">Instagram  </option>
+<option value="tl">Telegram  </option>
+<option value="fc">Facebook  </option>
+<option value="otr">Otro  </option>
+
+
+
+
+</select>
+
+
+</p>
+ </form>
+
+
+
+
+
+
+</body>
+
+</html>
